@@ -1,5 +1,1 @@
-{
-  "url": "https://www.baidu.com",
-  "name": "百度",
-  "color": "f29513"
-}
+https://github.com/fturly/TASK/wiki/Home/_edit#
